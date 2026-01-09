@@ -1,0 +1,33 @@
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.navbar {
+    background: #0f2027;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.table thead {
+    background: #0f2027;
+    color: white;
+}
+
+.btn-primary {
+    background: #2a5298;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #1e3c72;
+}
